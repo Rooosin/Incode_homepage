@@ -381,7 +381,7 @@ safe("Photo", () => {
   let sel = "0";
   chipGroup($("#albumTabs"), ALBUMS.map((a, i) => [i, a.label]).concat([["wall", "Photo wall"]]), v => {
     sel = v; render();
-    if (v === "wall") $("#album").closest(".sec").scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth" });
+    const sec = $("#album").closest(".sec"); if (v === "wall" || sec.getBoundingClientRect().top < 0) sec.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth" });  
   });
   addEventListener("resize", () => { if (sel === "wall") fitWall(); });
   /* timeline: only the event being read has a filled dot; it moves down as you scroll */
