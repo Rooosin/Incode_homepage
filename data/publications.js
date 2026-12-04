@@ -207,7 +207,7 @@ window.PUBLICATIONS = {
       title: "Spatiotemporally controlled drug delivery via photothermally driven conformational change of self-integrated plasmonic hybrid nanogels",
       authors: "Seungki Lee, Subeen Kim, Doyun Kim, Jieun You, Ji Soo Kim, Hakchun Kim, Jungwon Park, Jihwan Song*, and Inhee Choi*",
       journal: "Journal of Nanobiotechnology",
-      impact: "IF 10.2 · Q1-5%",
+      impact: "IF 10.2 · Q1-7.3%",
       volume: "21, 191",
       date: "2023.06",
       link: "https://doi.org/10.1186/s12951-023-01935-x"
@@ -218,7 +218,7 @@ window.PUBLICATIONS = {
       title: "Ultrasensitive and real-time optical detection of cellular oxidative stress using graphene-covered tunable plasmonic interfaces",
       authors: "Hakchun Kim, Hyun Ji An, Junhee Park, Yohan Lee, Min Seob Kim, Seungki Lee, Nam Dong Kim, Jihwan Song*, and Inhee Choi*",
       journal: "Nano Convergence",
-      impact: "IF 10.038 · Q1-7.3%",
+      impact: "IF 10.038 · Q1-12.1%",
       volume: "9, 23",
       date: "2022.05",
       link: "https://nanoconvergencejournal.springeropen.com/articles/10.1186/s40580-022-00315-9"
@@ -284,7 +284,7 @@ window.PUBLICATIONS = {
       title: "Adjustable and versatile 3D tumor spheroid culture platform with interfacial elastomeric wells",
       authors: "Hyun Ji An, Hyo Sil Kim, Jung A Kwon, Jihwan Song*, and Inhee Choi*",
       journal: "ACS Applied Materials & Interfaces",
-      impact: "IF 10.383 · Q1-15%",
+      impact: "IF 10.383 · Q1-11.5%",
       volume: "12, 6924",
       date: "2020.02",
       link: "https://doi.org/10.1021/acsami.9b21471"
@@ -295,7 +295,7 @@ window.PUBLICATIONS = {
       title: "Nanophotonic cell lysis and polymerase chain reaction (PCR) with gravity-driven cell enrichment for rapid detection of pathogens",
       authors: "Byungrae Cho, Sang Hun Lee, Jihwan Song, Saptati Bhattacharjee, Jeffrey Feng, SoonGweon Hong, Minsun Song, Wonseok Kim, Jonghwan Lee, Doyeon Bang, Bowen Wang, Lee W. Riley, and Luke P. Lee*",
       journal: "ACS Nano",
-      impact: "IF 18.027 · Q1-5%",
+      impact: "IF 18.027 · Q1-3.7%",
       volume: "13, 13866",
       date: "2019.12",
       link: "https://doi.org/10.1021/acsnano.9b04685"
@@ -306,7 +306,7 @@ window.PUBLICATIONS = {
       title: "Multifunctional nanorobot system for active therapeutic delivery and synergistic chemo-photothermal therapy",
       authors: "Zhen Jin, Kim Tien Nguyen, Gwangjun Go, Byungjeon Kang, Hyun-Ki Min, Seok-Jae Kim, Yun Kim, Hao Li, Chang-Sei Kim, Seonmin Lee, Sukho Park*, Kyu-Pyo Kim*, Kang Moo Huh*, Jihwan Song*, Jong-Oh Park*, and Eunpyo Choi*",
       journal: "Nano Letters",
-      impact: "IF 12.262 · Q1-5%",
+      impact: "IF 12.262 · Q1-6.5%",
       volume: "19, 8550",
       date: "2019.11",
       link: "https://doi.org/10.1021/acs.nanolett.9b03051"
@@ -317,7 +317,7 @@ window.PUBLICATIONS = {
       title: "Photothermally-enhanced molecular delivery and cellular positioning on patterned plasmonic interfaces",
       authors: "Tae Ho Kang, Seungki Lee, Jung A Kwon, Jihwan Song, and Inhee Choi*",
       journal: "ACS Applied Materials & Interfaces",
-      impact: "IF 10.383 · Q1-10%",
+      impact: "IF 10.383 · Q1-11.5%",
       volume: "11, 36420",
       date: "2019.09",
       link: "https://doi.org/10.1021/acsami.9b13576"
@@ -328,7 +328,7 @@ window.PUBLICATIONS = {
       title: "Bubble-free rapid microfluidic PCR",
       authors: "Sang Hun Lee, Jihwan Song, Byungrae Cho, SoonGweon Hong, Ori Hoxha, Taewook Kang, Dongchoul Kim, and Luke P. Lee*",
       journal: "Biosensors and Bioelectronics",
-      impact: "IF 12.545 · Q1-1%",
+      impact: "IF 12.545 · Q1-0.6%",
       volume: "126, 725",
       date: "2019.02",
       link: "https://doi.org/10.1016/j.bios.2018.10.005"
@@ -339,7 +339,7 @@ window.PUBLICATIONS = {
       title: "Tunable quasi-plasticity of microscale shape memory alloys",
       authors: "Jihwan Song and Dongchoul Kim*",
       journal: "Advanced Theory and Simulations",
-      impact: "IF 4.105 · Q1-20%",
+      impact: "IF 4.105 · Q1-16.3%",
       volume: "2, 1800147",
       date: "2019.02",
       link: "https://doi.org/10.1002/adts.201800147"
@@ -372,7 +372,7 @@ window.PUBLICATIONS = {
       title: "Microphysiological analysis platform of pancreatic islet β-cell spheroids",
       authors: "Sang Hun Lee, SoonGweon Hong, Jihwan Song, Byungrae Cho, Esther J. Han, Sravani Kondapavulur, Dongchoul Kim, and Luke P. Lee*",
       journal: "Advanced Healthcare Materials",
-      impact: "IF 11.092 · Q1-10%",
+      impact: "IF 11.092 · Q1-9.4%",
       volume: "7, 1701111",
       date: "2018.01",
       link: "https://doi.org/10.1002/adhm.201701111"
