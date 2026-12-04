@@ -60,7 +60,7 @@ window.PUBLICATIONS = {
       title: "From microstructure to performance through coupled electrochemical and mechanical insights in all-solid-state batteries",
       authors: "Chaeeun Sung, Jihwan Song*, and Yoon Koo Lee*",
       journal: "Journal of Energy Storage",
-      impact: "IF 10.7 · Q1-15%",
+      impact: "IF 10.7 · Q1-14.9%",
       volume: "180, 124264",
       date: "2026.08",
       link: "https://doi.org/10.1016/j.est.2026.124264"
@@ -71,7 +71,7 @@ window.PUBLICATIONS = {
       title: "A rapid detection of Nipah virus nucleocapsid antigen in inactivated viral cultures",
       authors: "Gyeongmu Choi, Jung Kim, Hansaem Lee, Pyeonghwa Jeon, Jae Hun Jeong, Yujin Jung, Jin Seo Park, Mi Kyoung Lee, Kyung-Chang Kim, Joo-Yeon Lee, Ha Yeon Park, Changwoo Park, Seil Kim, Hana Yi, Jihwan Song, Hyun-Joo Kim*, Jong-Hwan Lee*, and Hong Gi Kim*",
       journal: "Emerging Microbes & Infections",
-      impact: "IF 7.0 · Q1-5%",
+      impact: "IF 7.0 · Q1-4.5%",
       volume: "15, 2716499",
       date: "2026.08",
       link: "https://doi.org/10.1080/22221751.2026.2716499"
@@ -82,7 +82,7 @@ window.PUBLICATIONS = {
       title: "Mode-dependent energy redistribution in Au nanohole arrays for concurrent photothermal conversion and reduced fluorescence quenching",
       authors: "Jiseok Han, Minki Kim, Jong-Hwan Lee*, Sang Hun Lee*, and Jihwan Song*",
       journal: "Small Structures",
-      impact: "IF 8.9 · Q1-20%",
+      impact: "IF 8.9 · Q1-18.9%",
       volume: "7",
       date: "2026.08",
       link: "https://doi.org/10.1002/sstr.70590",
@@ -95,7 +95,7 @@ window.PUBLICATIONS = {
       title: "Silica/nano graphene oxide nanocomposites decorated with Au@Ag nanoparticles as surface-enhanced raman scattering tags for highly sensitive quantitative lateral flow immunoassays",
       authors: "Cho-Hee Yang†, Sohyeon Jang†, Seunggyun Byeon†, Jaehi Kim, Hye-Seong Cho, Sungwoo Park, Yoon-Hee Kim, Sung-Kyu Lee, Yeonghee Jeong, Yuna Youn, Hyejin Chang, Homan Kang, Jin-Hyeok Hwang, Jong-chan Lee*, Jihwan Song*, and Bong-Hyun Jun*",
       journal: "Small Structures",
-      impact: "IF 8.9 · Q1-20%",
+      impact: "IF 8.9 · Q1-18.9%",
       volume: "7",
       date: "2026.08",
       link: "https://doi.org/10.1002/sstr.70569"
@@ -128,7 +128,7 @@ window.PUBLICATIONS = {
       title: "Early Diagnosis of Pancreatic Ductal Adenocarcinoma (PDAC) by using Signal-Enhanced Lateral Flow Immunoassay (SELFI)",
       authors: "Sohyeon Jang†, Minsup Shin†, Jiseok Han†, Han-Joo Bae, Yuna Youn, Hye-Seong Cho, Kwanghee Yoo, Jun-Sik Chu, Jaehyun An, Hyejin Chang, Jaehi Kim*, Jihwan Song*, Jong-chan Lee*, Luke P. Lee*, and Bong-Hyun Jun*",
       journal: "Nature Communications",
-      impact: "IF 18.1 · Q1-5%",
+      impact: "IF 18.1 · Q1-4.6%",
       volume: "17, 2768",
       date: "2026.02",
       link: "https://www.nature.com/articles/s41467-026-69204-7"
@@ -139,7 +139,7 @@ window.PUBLICATIONS = {
       title: "Comparative analysis of sample loop and counting bead–based methods for size-dependent bias in flow cytometry",
       authors: "Hye Ji Shin†, Subeen Kim†, Minjeong Kwak, Inchul Yang, Sang-Ryoul Park, Jihwan Song*, and Ji Youn Lee*",
       journal: "Analytical Chemistry",
-      impact: "IF 6.7 · Q1-5%",
+      impact: "IF 6.7 · Q1-5.0%",
       volume: "97, 25999",
       date: "2025.11",
       link: "https://doi.org/10.1021/acs.analchem.5c03537"
@@ -150,7 +150,7 @@ window.PUBLICATIONS = {
       title: "Advanced multiscale modeling of potassium-ion batteries for interplay of electrochemical and mechanical behavior across scales",
       authors: "Subeen Kim, Yun Kim, Yoon Koo Lee*, and Jihwan Song*",
       journal: "Small Structures",
-      impact: "IF 13.9 · Q1-10%",
+      impact: "IF 13.9 · Q1-6.9%",
       volume: "6, 2400640",
       date: "2025.04",
       link: "https://onlinelibrary.wiley.com/doi/10.1002/sstr.202400640"
@@ -161,7 +161,7 @@ window.PUBLICATIONS = {
       title: "B-H curve estimation and air gap optimization for high-performance split core",
       authors: "Minjoong Kim†, Myungseo Lee†, Sijeong Lee, Jaeyun Lee*, and Jihwan Song*",
       journal: "Materials",
-      impact: "IF 3.1 · Q1-25%",
+      impact: "IF 3.1 · Q1-21.7%",
       volume: "18, 644",
       date: "2025.01",
       link: "https://www.mdpi.com/1996-1944/18/3/644"
@@ -172,7 +172,7 @@ window.PUBLICATIONS = {
       title: "Nanoplasmonic Rapid Antimicrobial-resistance Point-of-care Identification Device: RAPIDx",
       authors: "Jong-Hwan Lee†, Jihwan Song†, SoonGweon Hong, Yun Kim, Minsun Song, Byungrae Cho, Tiffany Wu, Lee W. Riley, Ulf Landegren, and Luke P. Lee*",
       journal: "Advanced Healthcare Materials",
-      impact: "IF 10.0 · Q1-5%",
+      impact: "IF 10.0 · Q1-4.7%",
       volume: "14, 2402044",
       date: "2024.08",
       link: "https://doi.org/10.1002/adhm.202402044",
@@ -185,7 +185,7 @@ window.PUBLICATIONS = {
       title: "Modeling and validation of driving performance of electric vehicle converted from internal combustion engine vehicle",
       authors: "Juhyun Park†, Hyunwoo Lim†, Sangjun Kim, Jihwan Song*, and Yoon Koo Lee*",
       journal: "IEEE Transactions on Transportation Electrification",
-      impact: "IF 7.0 · Q1-10%",
+      impact: "IF 7.0 · Q1-10.1%",
       volume: "11, 486",
       date: "2024.04",
       link: "https://ieeexplore.ieee.org/document/10506683"
@@ -218,7 +218,7 @@ window.PUBLICATIONS = {
       title: "Ultrasensitive and real-time optical detection of cellular oxidative stress using graphene-covered tunable plasmonic interfaces",
       authors: "Hakchun Kim, Hyun Ji An, Junhee Park, Yohan Lee, Min Seob Kim, Seungki Lee, Nam Dong Kim, Jihwan Song*, and Inhee Choi*",
       journal: "Nano Convergence",
-      impact: "IF 10.038 · Q1-10%",
+      impact: "IF 10.038 · Q1-7.3%",
       volume: "9, 23",
       date: "2022.05",
       link: "https://nanoconvergencejournal.springeropen.com/articles/10.1186/s40580-022-00315-9"
@@ -240,7 +240,7 @@ window.PUBLICATIONS = {
       title: "High-spatial and colourimetric imaging of histone modifications in single senescent cells using plasmonic nanoprobes",
       authors: "Hyun Ji An†, Yun Kim†, Soojeong Chang†, Hakchun Kim, Jihwan Song*, Hyunsung Park*, and Inhee Choi*",
       journal: "Nature Communications",
-      impact: "IF 17.694 · Q1-5%",
+      impact: "IF 17.694 · Q1-3.3%",
       volume: "12, 5899",
       date: "2021.10",
       link: "https://www.nature.com/articles/s41467-021-26224-9"
@@ -251,7 +251,7 @@ window.PUBLICATIONS = {
       title: "Free manipulation system for nanorobot cluster based on complicated multi-coil electromagnetic actuator",
       authors: "Yun Kim, Jun Keun Chae, Jong-Hwan Lee, Eunpyo Choi, Yoon Koo Lee, and Jihwan Song*",
       journal: "Scientific Reports",
-      impact: "IF 4.996 · Q1-15%",
+      impact: "IF 4.996 · Q1-13.7%",
       volume: "11, 19756",
       date: "2021.10",
       link: "https://www.nature.com/articles/s41598-021-98957-y"
@@ -262,7 +262,7 @@ window.PUBLICATIONS = {
       title: "Multi-scale coupled mechanical-electrochemical modeling for study on stress generation and its impact on multi-layered electrodes in Lithium-ion batteries",
       authors: "Yoon Koo Lee*, Jihwan Song, and Jonghyun Park",
       journal: "Electrochimica Acta",
-      impact: "IF 7.336 · Q1-15%",
+      impact: "IF 7.336 · Q1-15.5%",
       volume: "138682",
       date: "2021.05",
       link: "https://doi.org/10.1016/j.electacta.2021.138682"
