@@ -13,6 +13,11 @@ window.ALBUMS = [
     label: "2026",
     events: [
       {
+        date: "2026.12.24",
+        title: "Christmas Party & Happy Birthday Seunggyun!",
+        images: ["photos/2026/2026-12-24.jpg"]
+      },
+      {
         date: "2026.11.11-11.14",
         title: "KSME Fall Meeting in Jeju",
         images: ["photos/2026/2026-11-11-a.jpg", "photos/2026/2026-11-11-b.jpg", "photos/2026/2026-11-11-c.jpg", "photos/2026/2026-11-11-d.jpg"]
