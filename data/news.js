@@ -9,6 +9,13 @@
 
 window.NEWS = [
   {
+    date: "2026.12",
+    type: "member",
+    title: "New Members",
+    text: "Seungwoo Lee joined our group as an Undergraduate Intern. Welcome!",
+    images: []
+  },
+  {
     date: "2026.11.11-11.14",
     type: "conf",
     title: "Attending a conference",
