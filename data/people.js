@@ -78,6 +78,10 @@ Dissertation: Development of multi-physics design system based on phase field mo
           name: "Seongwoo Hong",
           photo: "people/seongwoo-hong.jpg",
           position: "Integrated Master's & Doctoral Program",
+          interests: [
+            "AI-driven protein design",
+            "Multiscale & multiphysics design of molecular diagnostic system"
+          ],
           education: ["2027 B.S., Mechanical Engineering"],
           email: "dmagnglgl@sogang.ac.kr"
         }
