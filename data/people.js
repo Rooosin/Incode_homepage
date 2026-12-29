@@ -73,6 +73,13 @@ Dissertation: Development of multi-physics design system based on phase field mo
           ],
           education: ["2026 B.S., Mechanical Engineering"],
           email: "sgbyeon@sogang.ac.kr"
+        },
+        {
+          name: "Seongwoo Hong",
+          photo: "people/seongwoo-hong.jpg",
+          position: "Integrated Master's & Doctoral Program",
+          education: ["2027 B.S., Mechanical Engineering"],
+          email: "dmagnglgl@sogang.ac.kr"
         }
       ]
     },
@@ -101,18 +108,6 @@ Dissertation: Development of multi-physics design system based on phase field mo
       ]
     },
     {
-      group: "URECA fellows",
-      people: [
-        {
-          name: "Seongwoo Hong",
-          photo: "people/seongwoo-hong.jpg",
-          position: "URECA Fellow",
-          education: ["Mar. 2021 – Present, B.S., Mechanical Engineering"],
-          email: "dmagnglgl@sogang.ac.kr"
-        }
-      ]
-    },
-    {
       group: "Undergraduate interns",
       people: [
         {
@@ -121,6 +116,13 @@ Dissertation: Development of multi-physics design system based on phase field mo
           position: "Undergraduate Intern",
           education: ["Mar. 2023 – Present, B.S., Mechanical Engineering"],
           email: "mskim03@sogang.ac.kr"
+        },
+        {
+          name: "Seungwoo Lee",
+          photo: "people/seungwoo-lee.jpg",
+          position: "Undergraduate Intern",
+          education: ["Mar. 2023 – Present, B.S., Mechanical Engineering"],
+          email: "dltmddn0317@kookmin.ac.kr"
         }
       ]
     }
