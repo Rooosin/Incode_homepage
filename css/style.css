@@ -594,6 +594,7 @@ button { font-family: inherit; }
 .ev-meta h3 { font-size: 1.2rem; font-weight: 800; line-height: 1.3; letter-spacing: -0.015em; }
 /* justified rows: each tile's width = its aspect ratio x --row, so a row shares one height and nothing is cropped */
 .gal { --row: 12rem; --cap: 99; display: flex; flex-wrap: wrap; align-items: flex-start; gap: 0.5rem; }
+@media (min-width: 641px) { .gal:has(> .ph:only-child) { --cap: 1.75; } } /* an event with a single photo: about as tall as the other rows, not full width */
 @media (max-width: 640px) { .gal { --row: 6.5rem; --cap: 2.5; gap: 0.35rem; } .gal .ph.wide { flex-basis: 100% !important; max-width: none !important; order: -1; } } /* phones: group shots (first photo, or the event's wide: list) go first at full width */ /* --cap: a lone tile on the last row grows at most 2.5x on phones */
 .gal .ph { display: block; overflow: hidden; background: var(--line); min-width: 0; }
 .gal img { display: block; width: 100%; height: 100%; object-fit: cover; }

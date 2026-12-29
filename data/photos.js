@@ -14,7 +14,7 @@ window.ALBUMS = [
     events: [
       {
         date: "2026.12.24",
-        title: "Christmas Party & Happy Birthday Seunggyun!",
+        title: "Christmas & Birthday Party. Happy Birthday Seunggyun!",
         images: ["photos/2026/2026-12-24.jpg"]
       },
       {
