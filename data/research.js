@@ -207,10 +207,10 @@ window.RESEARCH = [
         title: "AI-Driven Design Framework for Next-Generation Vaccine Systems",
         image: "research/intelligent-3.jpg",
         text: [
-          "Next-generation mRNA vaccines require both efficient delivery systems and rational antigen design to achieve high efficacy and stability. Our group develops AI-assisted frameworks to address both challenges through data-driven optimization and molecular modeling.",
+          "Next-generation mRNA vaccines require both efficient delivery systems and rational molecular design to achieve high efficacy and stability. Our group develops AI-assisted frameworks to address both challenges through data-driven optimization and molecular modeling.",
           "To guide the formulation of lipid nanoparticles (LNPs) for mRNA delivery, we integrate microfluidic mixing data with predictive machine learning models. This enables rapid exploration of formulation parameters and mixing conditions to enhance encapsulation efficiency and particle uniformity.",
-          "In parallel, we apply generative AI and molecular simulation techniques to design and screen novel antigen sequences. By coupling large-scale sequence generation with structural stability and binding energy analysis, we identify optimized candidates with improved immunogenic potential.",
-          "Together, these approaches support an intelligent, simulation-guided pipeline for the development of mRNA-based vaccine systems."
+          "In parallel, we apply generative AI to design self-assembling protein nanocages for mRNA delivery and antigen display. By coupling sequence generation with structure prediction and interface energy analysis, we identify promising candidates. Our current work focuses on ferritin nanocages, aiming for a larger internal cavity than the native 24-subunit form.",
+          "Together, these approaches support an intelligent, simulation-guided pipeline for the design and evaluation of next-generation vaccine platforms."
         ],
         refs: []
       }
