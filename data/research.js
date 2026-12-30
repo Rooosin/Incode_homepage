@@ -202,10 +202,10 @@ window.RESEARCH = [
         title: "AI-Driven Design of Biochip Platforms",
         image: "research/intelligent-2.jpg",
         text: [
-          "Our group applies artificial intelligence to design and optimize biochip systems for biomedical applications, for example exosome separation and 3D spheroid culture.",
+          "Our group applies artificial intelligence to design and optimize biochip systems for biomedical applications, including exosome separation and photothermal heating for on-chip nucleic acid amplification.",
           "In the exosome separation platform, we combine multiphysics simulation and Bayesian optimization to refine microfluidic chamber and outlet geometries. This approach enables precise control over flow conditions and particle behavior, significantly improving exosome separation efficiency and yield.",
-          "In parallel, we apply deep learning models to the design of 3D spheroid culture chips for organ-on-a-chip applications. Through multiphysics simulation-based data generation and neural network training, we develop predictive tools that relate device geometry to key biological outcomes, such as spheroid formation, nutrient flow, and drug response. This approach allows rapid evaluation and fine-tuning of chip designs for high-performance drug screening platforms.",
-          "By integrating simulation and machine learning, we provide a data-driven framework for rapidly developing customized biochips suited for diagnostics, drug screening, and personalized therapy research."
+          "In parallel, we are developing machine learning models to guide the design of plasmonic gold nanospike substrates that serve as light-driven heaters for on-chip recombinase polymerase amplification (RPA). We use electromagnetic simulations to generate training data and investigate how nanospike geometry, material, and illumination wavelength influence light absorption. This approach is designed to enable rapid performance prediction and inverse design of substrates that achieve a target absorption with minimal material use.",
+          "By integrating simulation and machine learning, we provide a data-driven framework for rapidly developing customized biochips suited for diagnostics and biomedical research."
         ],
         refs: []
       },
