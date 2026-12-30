@@ -108,6 +108,12 @@ window.RESEARCH = [
         refs: [
           {
             label: "Related publication",
+            title: "Early Diagnosis of Pancreatic Ductal Adenocarcinoma (PDAC) by using Signal-Enhanced Lateral Flow Immunoassay (SELFI)",
+            venue: "Nature Communications (IF 18.1), 2026",
+            link: "https://www.nature.com/articles/s41467-026-69204-7"
+          },
+          {
+            label: "Related publication",
             title: "Nanoplasmonic Rapid Antimicrobial-resistance Point-of-care Identification Device: RAPIDx",
             venue: "Advanced Healthcare Materials (IF 10.0), 2024 · Inside Back Cover",
             link: "https://doi.org/10.1002/adhm.202402044"
